@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_clear_temp"
+        android:title="Effacer historique temperature"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_clear_dist"
+        android:title="Effacer historique distance"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_about"
+        android:title="A propos"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_exit"
+        android:title="Quitter"
+        app:showAsAction="never"/>
+
+</menu>

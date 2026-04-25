@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Direction"
+        android:layout_marginBottom="6dp" />
+
+    <Spinner
+        android:id="@+id/spinnerTemp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/temp_directions" />
+
+    <EditText
+        android:id="@+id/etTempInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Valeur"
+        android:inputType="numberDecimal|numberSigned"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnTempConvert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Convertir"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:id="@+id/tvTempResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resultat : -"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
